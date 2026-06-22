@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giải Pickleball Cặp Đôi - Davis Cup Style</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>🏓 Giải Pickleball Cặp Đôi</h1>
+        <p class="subtitle">Davis Cup Style Tournament</p>
+    </header>
+
+    <main>
+        <section id="player-input-section" class="section">
+            <h2>Nhập danh sách vận động viên</h2>
+            <p class="hint">Nhập tên mỗi vận động viên trên một dòng (cần ít nhất 4 người, số chẵn)</p>
+            <textarea id="player-list" rows="12" placeholder="Nguyễn Văn A&#10;Trần Thị B&#10;Lê Văn C&#10;Phạm Thị D&#10;Hoàng Văn E&#10;Vũ Thị F&#10;Đặng Văn G&#10;Bùi Thị H"></textarea>
+            <div class="button-group">
+                <button id="btn-generate" class="btn btn-primary">Tạo giải đấu</button>
+                <button id="btn-sample" class="btn btn-secondary">Dữ liệu mẫu</button>
+            </div>
+        </section>
+
+        <section id="teams-section" class="section hidden">
+            <h2>Các cặp đôi thi đấu</h2>
+            <div class="actions">
+                <button id="btn-shuffle" class="btn btn-secondary">Bốc thăm lại</button>
+                <button id="btn-confirm-teams" class="btn btn-primary">Xác nhận & Tạo lịch</button>
+            </div>
+            <div id="teams-container" class="teams-grid"></div>
+        </section>
+
+        <section id="groups-section" class="section hidden">
+            <h2>Vòng bảng</h2>
+            <div id="groups-container"></div>
+        </section>
+
+        <section id="schedule-section" class="section hidden">
+            <h2>Lịch thi đấu</h2>
+            <p class="schedule-info">Thi đấu vào các ngày cuối tuần (Thứ 7 & Chủ nhật), bắt đầu từ 04/07/2026</p>
+            <div id="schedule-container"></div>
+        </section>
+
+        <section id="knockout-section" class="section hidden">
+            <h2>Vòng loại trực tiếp</h2>
+            <div id="knockout-container"></div>
+        </section>
+
+        <section id="standings-section" class="section hidden">
+            <h2>Bảng xếp hạng</h2>
+            <div id="standings-container"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Giải Pickleball Cặp Đôi - Davis Cup Style &copy; 2026</p>
+    </footer>
+
+    <script src="js/tournament.js"></script>
+    <script src="js/scheduler.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
